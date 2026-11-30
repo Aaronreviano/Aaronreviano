@@ -23,7 +23,7 @@ I use DNI if necessary, DNIUF when I near my friends but feel free to cuddle or 
 
 * multi-fandom * + rare pairship type person, (maybe?) 
  
-"think twice, before be my friend i never have longer friendship,, sometimes I being rude or evil when I did it to you, I deeply apologize." 🥀 
+"think twice, before be my friend i never have longer friendship,, sometimes I being rude or mean when I did it to you, I deeply apologize." 🥀 
 
 (the best collab with ever! @Engie_is_mybf <3 (On TT!)
 
