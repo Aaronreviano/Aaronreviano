@@ -13,6 +13,8 @@ Banner by : @Just_R0n!! 💤 = me
 
 ***don't take my stuff or copy without my permission.***
 
+***Call me Ron but if you're my close friend you can call me Aaron!***
+
 💤 : " Might online on random time somehow,,, "
 
 Tags: c+h, dnc, int, w2c, w2i, (the most I never or rarely use) DNI, DNIUF, DNIUID. 
