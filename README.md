@@ -37,4 +37,6 @@ I use DNI if necessary, DNIUF when I near my friends but feel free to cuddle or 
 
 (the best collab with ever! @Engie_is_mybf <3 (On TT!)
 
+🎉 My birthday 🍰 : 12/15 ! 
+
 <img width="1412" height="1412" alt="1000094691" src="https://github.com/user-attachments/assets/ececb340-e332-41b4-b51a-273f38e8fa03" />
