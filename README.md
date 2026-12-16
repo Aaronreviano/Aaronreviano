@@ -1,6 +1,8 @@
 Banner by : @Just_R0n!! 💤 = me
 
-!! **character by : @HawksRBX**!! 
+!! **character by : @HawksRBX**!!
+
+FANART BY : @wardin1 (ON DISCORD) 
 
               ⚔️🎩  
              
