@@ -1,8 +1,10 @@
 Banner by : @Just_R0n!! 💤 = me
 
-             🚬🔎 
+!! **character by : @HawksRBX**!! 
+
+              ⚔️🎩  
              
-![1000094776](https://github.com/user-attachments/assets/c2597479-c47f-4e60-8c07-957a32e1d3bc)
+<img width="2304" height="1024" alt="1000094952" src="https://github.com/user-attachments/assets/2eca933d-d7b6-455f-9f59-00e7758f07c5" />
 
 ## digital artist type / 🎨 🖌️ 
 
