@@ -19,7 +19,7 @@ FANART BY : @wardin1 (ON DISCORD)
 
 ***Call me Ron but if you're my close friend you can call me Aaron!***
 
-💤 : " Might online on random time somehow,,, " 🚫 - OFFLINE / PERSONAL ISSUES!! 
+💤 : " Might online on random time somehow,,, "
 
 Tags: c+h, dnc, int, w2c, w2i, (the most I never or rarely use) DNI, DNIUF, DNIUID. 
 
